@@ -57,6 +57,7 @@ brew install bat
 brew install composer
 brew install iterm2
 brew install age
+brew install sleepwatcher
 
 #
 # Python, Go and PHP
@@ -186,4 +187,9 @@ then
 else
     echo "xcode is already installed"
 fi
+
+# Enable sleepwatcher. This will ask for some permissions
+brew services start sleepwatcher
+
+
 
